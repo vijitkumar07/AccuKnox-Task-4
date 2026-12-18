@@ -1,0 +1,33 @@
+{
+    "analysis_time": "2026-12-19T00:02:32.464920",
+    "total_events": 8,
+    "failed_logins": 7,
+    "threat_count": 3,
+    "severity_summary": {
+        "CRITICAL": 1,
+        "HIGH": 2
+    },
+    "threats": [
+        {
+            "category": "BRUTE_FORCE",
+            "ip": "192.168.1.10",
+            "username": null,
+            "severity": "CRITICAL",
+            "details": "5 failed attempts within 300 seconds"
+        },
+        {
+            "category": "ACCOUNT_ATTACK",
+            "ip": null,
+            "username": "admin",
+            "severity": "HIGH",
+            "details": "5 failed login attempts"
+        },
+        {
+            "category": "INVALID_IP",
+            "ip": "invalid-ip",
+            "username": "test",
+            "severity": "HIGH",
+            "details": "Invalid IP address detected"
+        }
+    ]
+}
